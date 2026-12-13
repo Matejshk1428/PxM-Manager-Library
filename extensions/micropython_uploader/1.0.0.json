@@ -7,7 +7,7 @@
   "platform": "ESP32",
   "firmware_type": "micropython",
   "path": "packages/micropython_uploader/1.0.0/package.zip",
-  "sha256": "515d9c19e1e6d6764e6127445b8980f8149cc7ccaf47ea4b2445b8fa7454809d",
+  "sha256": "1a10164a61501b755ed7462b42a8db1cb8e875fc4094812e0089f28c0c7c898b",
   "programming_mode": "STANDALONE",
   "live_api": {}
 }
