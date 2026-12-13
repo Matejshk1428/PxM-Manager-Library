@@ -1,0 +1,14 @@
+{
+  "id": "heltec-wifi-lora-32-v3",
+  "name": "Heltec WiFi LoRa 32 V3",
+  "description": "ESP32-S3 board with SX1262 LoRa and OLED; native C++ via PlatformIO",
+  "platform": "ESP32",
+  "architecture": "xtensa",
+  "chip_family": "ESP32-S3",
+  "usb": true,
+  "default_baud": 115200,
+  "flash_size": "8MB",
+  "upload_method": "platformio",
+  "platformio_board": "heltec_wifi_lora_32_V3",
+  "builtin": true
+}
