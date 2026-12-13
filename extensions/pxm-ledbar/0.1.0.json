@@ -1,0 +1,18 @@
+{
+  "id": "pxm-ledbar",
+  "name": "PxM LEDBar controller",
+  "version": "0.1.0",
+  "type": "extension",
+  "description": "An Extension which can be used to control Ws2812b ledBAR-s",
+  "platform": "ESP32",
+  "firmware_type": "micropython",
+  "path": "packages/pxm-ledbar/0.1.0/package.zip",
+  "sha256": "83b9ccd11078f678938f6decdd6a8225785a107488afa721fc92c8f4c725b74e",
+  "programming_mode": "LIVE",
+  "live_api": {
+    "host_modules": [
+      "led"
+    ],
+    "protocol": "PXM-LIVE-1"
+  }
+}
