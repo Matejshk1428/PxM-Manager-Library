@@ -7,7 +7,7 @@
   "platform": "ESP32",
   "firmware_type": "micropython",
   "path": "packages/pxm-ledbar/0.1.0/package.zip",
-  "sha256": "83b9ccd11078f678938f6decdd6a8225785a107488afa721fc92c8f4c725b74e",
+  "sha256": "8e3ab0c8ff14ceee2e23b6d68d5b5ae706d3286b1207d4d214c83ac18b654cb6",
   "programming_mode": "LIVE",
   "live_api": {
     "host_modules": [
