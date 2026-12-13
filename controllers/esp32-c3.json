@@ -1,0 +1,12 @@
+{
+  "id": "esp32-c3",
+  "name": "ESP32 C3",
+  "description": "ESP32-C3 development board",
+  "platform": "ESP32",
+  "architecture": "riscv32",
+  "usb": true,
+  "default_baud": 115200,
+  "flash_size": "Unknown",
+  "upload_method": "mpremote",
+  "builtin": true
+}
