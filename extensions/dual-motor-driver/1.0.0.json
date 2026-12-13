@@ -1,0 +1,13 @@
+{
+  "id": "dual-motor-driver",
+  "name": "Dual Motor Driver",
+  "version": "1.0.0",
+  "type": "extension",
+  "description": "DVR8833 Dual motor Driver with PWM",
+  "platform": "ESP32",
+  "firmware_type": "micropython",
+  "path": "packages/dual-motor-driver/1.0.0/package.zip",
+  "sha256": "41e782ee6292a2ac636785326a5794502437bef45103c0b3d97e7216fc0789f2",
+  "programming_mode": "STANDALONE",
+  "live_api": {}
+}
