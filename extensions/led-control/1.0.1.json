@@ -7,7 +7,7 @@
   "platform": "ESP32",
   "firmware_type": "micropython",
   "path": "packages/led-control/1.0.1/package.zip",
-  "sha256": "b33e0913e1aa000b91b5907ebc766b93bdda42cd6665d28aeea319710ae63aa0",
+  "sha256": "ee1bd35bddce2843276f950aadaf1d7cb46063801b1315966d412de36305c11d",
   "programming_mode": "LIVE",
   "live_api": {
     "device_modules": {
