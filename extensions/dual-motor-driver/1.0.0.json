@@ -7,7 +7,7 @@
   "platform": "ESP32",
   "firmware_type": "micropython",
   "path": "packages/dual-motor-driver/1.0.0/package.zip",
-  "sha256": "41e782ee6292a2ac636785326a5794502437bef45103c0b3d97e7216fc0789f2",
+  "sha256": "af2d0a883d6774dc4ac9d5116144fbcb4be2d084cf66af5975220b03b6f98001",
   "programming_mode": "STANDALONE",
   "live_api": {}
 }
