@@ -1,0 +1,14 @@
+{
+  "id": "modular-v0.1",
+  "name": "Modular V0.1",
+  "family": "PX Modular",
+  "target_chip": "ESP32-WROOM-32",
+  "target_board": "esp32dev",
+  "manager_firmware": "0.6.4",
+  "manager_protocol": "px-modular-http-v0.6",
+  "transport": "Wi-Fi OTA",
+  "slots": 7,
+  "upgrade_supported": true,
+  "description": "PX Modular board profile; connects to the existing PX Modular Manager over its OTA Wi-Fi access point.",
+  "builtin": true
+}
