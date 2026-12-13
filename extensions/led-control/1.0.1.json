@@ -1,0 +1,21 @@
+{
+  "id": "led-control",
+  "name": "LED Control",
+  "version": "1.0.1",
+  "type": "extension",
+  "description": "Reusable GPIO LED control Extension with a serial LIVE bridge for ESP32 MicroPython.",
+  "platform": "ESP32",
+  "firmware_type": "micropython",
+  "path": "packages/led-control/1.0.1/package.zip",
+  "sha256": "b33e0913e1aa000b91b5907ebc766b93bdda42cd6665d28aeea319710ae63aa0",
+  "programming_mode": "LIVE",
+  "live_api": {
+    "device_modules": {
+      "led": "led_control"
+    },
+    "host_modules": [
+      "led"
+    ],
+    "protocol": "PXM-LIVE-1"
+  }
+}
