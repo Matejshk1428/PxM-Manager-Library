@@ -1,0 +1,84 @@
+{
+  "schema": 1,
+  "name": "PxM Manager Library",
+  "contents": {
+    "packages": 8,
+    "extensions": 4,
+    "boards": 1,
+    "controllers": 3
+  },
+  "files": [
+    {
+      "path": "README.md",
+      "sha256": "77333de1cabe11ba0ba1e33993f37e0bc18421a20dbe68d5316f570ac01d2320"
+    },
+    {
+      "path": "boards/modular-v0.1.json",
+      "sha256": "6140f6cc292d190ed61d4e355f9018d694b4222b73a6002ebf5e00dce8183f18"
+    },
+    {
+      "path": "controllers/esp32-c3.json",
+      "sha256": "2a4873ee8389d20747aeec9d04b98547474b3532f947cda99ddfc549e01e7871"
+    },
+    {
+      "path": "controllers/esp32-devkit.json",
+      "sha256": "ced39c676bc49eecc2a1c3072a833568ac191323da06d236c629c345c1325690"
+    },
+    {
+      "path": "controllers/heltec-wifi-lora-32-v3.json",
+      "sha256": "919048209d496b829ea97adae9de426c3d6b308f07833b202dfda333b9d10876"
+    },
+    {
+      "path": "extensions/dual-motor-driver/1.0.0.json",
+      "sha256": "0810c7f60e5ed42c22a5640827686aec6cd0e67d4b9eb6dcf545cedc32d1d446"
+    },
+    {
+      "path": "extensions/led-control/1.0.1.json",
+      "sha256": "e9405e833f20d9beb54ebd48947c95c339ba7308a0fcab0e43c7f963b718b198"
+    },
+    {
+      "path": "extensions/micropython_uploader/1.0.0.json",
+      "sha256": "900e66ad499bd54ab6c1b1371d7573eea2161109742cb4cd75f3011a2e18cd14"
+    },
+    {
+      "path": "extensions/pxm-ledbar/0.1.0.json",
+      "sha256": "5f39c6f72f2e74189ab02501bc32b4dd6942bd9eac1cc521690294c0387a192a"
+    },
+    {
+      "path": "manifest.json",
+      "sha256": "4004b2c5355b5bd65b6baedee93b0c3b836ef891928c8b9595d6cbd271b61ea5"
+    },
+    {
+      "path": "packages/dual-motor-driver/1.0.0/package.zip",
+      "sha256": "41e782ee6292a2ac636785326a5794502437bef45103c0b3d97e7216fc0789f2"
+    },
+    {
+      "path": "packages/esp32_demo/1.0.0/package.zip",
+      "sha256": "1ea3923b985ded126733959967d2184eb3032df3fd66d01cdc50c3699780bb74"
+    },
+    {
+      "path": "packages/heltec-v3-cpp-demo/1.0.0/package.zip",
+      "sha256": "b813f855505b6a40f263362d574573b68f0164254ee7b608f6881ae285353d70"
+    },
+    {
+      "path": "packages/led-control/1.0.0/package.zip",
+      "sha256": "5bc606ed53d315769138a747aac6fb3facc98a5ea3a9f50481db213fc5853a6a"
+    },
+    {
+      "path": "packages/led-control/1.0.1/package.zip",
+      "sha256": "b33e0913e1aa000b91b5907ebc766b93bdda42cd6665d28aeea319710ae63aa0"
+    },
+    {
+      "path": "packages/led-sos-sign/1.0.0/package.zip",
+      "sha256": "8ecde02cb94d7b84f1e059de685d37ba1a49771761bf9a08f8a25b3fe58c9d02"
+    },
+    {
+      "path": "packages/micropython_uploader/1.0.0/package.zip",
+      "sha256": "515d9c19e1e6d6764e6127445b8980f8149cc7ccaf47ea4b2445b8fa7454809d"
+    },
+    {
+      "path": "packages/pxm-ledbar/0.1.0/package.zip",
+      "sha256": "83b9ccd11078f678938f6decdd6a8225785a107488afa721fc92c8f4c725b74e"
+    }
+  ]
+}
