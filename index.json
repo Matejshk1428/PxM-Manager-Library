@@ -30,19 +30,19 @@
     },
     {
       "path": "extensions/dual-motor-driver/1.0.0.json",
-      "sha256": "0810c7f60e5ed42c22a5640827686aec6cd0e67d4b9eb6dcf545cedc32d1d446"
+      "sha256": "f0cce76e66e9db85c06ad54bbccae13ac66731fdfb68927a2956a20f4edf8d3c"
     },
     {
       "path": "extensions/led-control/1.0.1.json",
-      "sha256": "e9405e833f20d9beb54ebd48947c95c339ba7308a0fcab0e43c7f963b718b198"
+      "sha256": "4e04f2b4519a0c2c556da21a802f392e6db81414455bac01a645cd7f0a889012"
     },
     {
       "path": "extensions/micropython_uploader/1.0.0.json",
-      "sha256": "900e66ad499bd54ab6c1b1371d7573eea2161109742cb4cd75f3011a2e18cd14"
+      "sha256": "13a837f1290eca1041838690ff37c1e9207272570886a527dffe75c963df6111"
     },
     {
       "path": "extensions/pxm-ledbar/0.1.0.json",
-      "sha256": "5f39c6f72f2e74189ab02501bc32b4dd6942bd9eac1cc521690294c0387a192a"
+      "sha256": "fd352afe852d54fa6e4d56d20cd6623788944b3326d3f1b793d826e6afa9e984"
     },
     {
       "path": "manifest.json",
@@ -50,35 +50,35 @@
     },
     {
       "path": "packages/dual-motor-driver/1.0.0/package.zip",
-      "sha256": "41e782ee6292a2ac636785326a5794502437bef45103c0b3d97e7216fc0789f2"
+      "sha256": "af2d0a883d6774dc4ac9d5116144fbcb4be2d084cf66af5975220b03b6f98001"
     },
     {
       "path": "packages/esp32_demo/1.0.0/package.zip",
-      "sha256": "1ea3923b985ded126733959967d2184eb3032df3fd66d01cdc50c3699780bb74"
+      "sha256": "390d27bf35606b3405f8b5de0ea858dcdb561f24738c5623c3403355207abc94"
     },
     {
       "path": "packages/heltec-v3-cpp-demo/1.0.0/package.zip",
-      "sha256": "b813f855505b6a40f263362d574573b68f0164254ee7b608f6881ae285353d70"
+      "sha256": "a993d9a9284ba2257a96eb98ecb2798860fcf745fcea2332577214238acb26fd"
     },
     {
       "path": "packages/led-control/1.0.0/package.zip",
-      "sha256": "5bc606ed53d315769138a747aac6fb3facc98a5ea3a9f50481db213fc5853a6a"
+      "sha256": "f8abb25d6ab7a0b3d6bee362a90bc1356c763a3215300197372cb83b2c9574e9"
     },
     {
       "path": "packages/led-control/1.0.1/package.zip",
-      "sha256": "b33e0913e1aa000b91b5907ebc766b93bdda42cd6665d28aeea319710ae63aa0"
+      "sha256": "ee1bd35bddce2843276f950aadaf1d7cb46063801b1315966d412de36305c11d"
     },
     {
       "path": "packages/led-sos-sign/1.0.0/package.zip",
-      "sha256": "8ecde02cb94d7b84f1e059de685d37ba1a49771761bf9a08f8a25b3fe58c9d02"
+      "sha256": "c357e6d543f7383f0bd2753f0e2222afb781c32cc9575805ec8f0115251dad00"
     },
     {
       "path": "packages/micropython_uploader/1.0.0/package.zip",
-      "sha256": "515d9c19e1e6d6764e6127445b8980f8149cc7ccaf47ea4b2445b8fa7454809d"
+      "sha256": "1a10164a61501b755ed7462b42a8db1cb8e875fc4094812e0089f28c0c7c898b"
     },
     {
       "path": "packages/pxm-ledbar/0.1.0/package.zip",
-      "sha256": "83b9ccd11078f678938f6decdd6a8225785a107488afa721fc92c8f4c725b74e"
+      "sha256": "8e3ab0c8ff14ceee2e23b6d68d5b5ae706d3286b1207d4d214c83ac18b654cb6"
     }
   ]
 }
