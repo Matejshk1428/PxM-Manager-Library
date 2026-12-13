@@ -1,0 +1,12 @@
+{
+  "schema": 1,
+  "name": "PxM Manager Library",
+  "visibility": "public",
+  "description": "Public packages, extensions, board profiles and controller profiles for PxM Manager.",
+  "contents": {
+    "packages": 8,
+    "extensions": 4,
+    "boards": 1,
+    "controllers": 3
+  }
+}
