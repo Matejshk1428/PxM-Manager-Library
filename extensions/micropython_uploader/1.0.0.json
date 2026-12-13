@@ -1,0 +1,13 @@
+{
+  "id": "micropython_uploader",
+  "name": "MicroPython: Your first package",
+  "version": "1.0.0",
+  "type": "extension",
+  "description": "Install and verify the official MicroPython firmware on a compatible ESP32-family device.",
+  "platform": "ESP32",
+  "firmware_type": "micropython",
+  "path": "packages/micropython_uploader/1.0.0/package.zip",
+  "sha256": "515d9c19e1e6d6764e6127445b8980f8149cc7ccaf47ea4b2445b8fa7454809d",
+  "programming_mode": "STANDALONE",
+  "live_api": {}
+}
