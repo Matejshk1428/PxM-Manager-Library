@@ -1,0 +1,12 @@
+{
+  "id": "esp32-devkit",
+  "name": "ESP32 DEVKIT",
+  "description": "Generic ESP32 development board",
+  "platform": "ESP32",
+  "architecture": "xtensa",
+  "usb": true,
+  "default_baud": 115200,
+  "flash_size": "Unknown",
+  "upload_method": "mpremote",
+  "builtin": true
+}
